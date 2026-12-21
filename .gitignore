@@ -1,0 +1,9 @@
+# Pliki binarne kompilatora
+gra
+gra.exe
+*.exe
+*.o
+*.out
+
+# Lokalne wyniki gry
+highscores.txt
